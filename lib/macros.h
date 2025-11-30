@@ -1,0 +1,18 @@
+#ifndef MACROS_H
+#define MACROS_H
+
+#define USERNAME_SIZE 64
+#define MAX_FILENAME 100
+#define MAX_FILES 1024
+#define MAX_USERS 1024
+#define MAX_STORAGE 1024
+#define MAX_CLIENT_DATA 1024
+#define MAX_RETURN_DATA 2048
+#define NS_PORT 2000
+
+
+#define CLI_SIDE_SS_PORT 2001
+
+#define SERIALIZER_BUFFER_SIZE 4096
+
+#endif
